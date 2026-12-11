@@ -294,6 +294,8 @@ class BaseCsc(Controller):
                 index=self.salinfo.index,
                 readonly=True,
                 include=["heartbeat"],
+                discard_out_of_order_telemetry=self.salinfo.discard_out_of_order_telemetry,
+                discard_out_of_order_events=self.salinfo.discard_out_of_order_events,
             ) as remote,
         ):
             try:

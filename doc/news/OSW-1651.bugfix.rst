@@ -1,0 +1,1 @@
+Fixed a bug related to discarding out of order telemetry and events.
